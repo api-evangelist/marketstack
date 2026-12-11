@@ -100,6 +100,49 @@ Model Context Protocol servers that expose the API to agents.
 
 - [marketstack (community)](https://apis.io/servers/marketstack/marketstack-community/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Marketstack Agentic Access](https://apis.io/agentic-access/marketstack/marketstack-agentic-access/)
+
+#### JSON Schema (31)
+
+The data models the API reads and writes.
+
+- [AccountsPayableResponse](https://apis.io/schemas/marketstack/marketstack-accounts-payable-response/)
+- [BondInfoResponse](https://apis.io/schemas/marketstack/marketstack-bond-info-response/)
+- [BondListResponse](https://apis.io/schemas/marketstack/marketstack-bond-list-response/)
+- [CIKSearchResponse](https://apis.io/schemas/marketstack/marketstack-ciksearch-response/)
+- [CommodityHistoricalResponse](https://apis.io/schemas/marketstack/marketstack-commodity-historical-response/)
+- [CommodityResponse](https://apis.io/schemas/marketstack/marketstack-commodity-response/)
+- [CompanyFactsByCIKResponse](https://apis.io/schemas/marketstack/marketstack-company-facts-by-cikresponse/)
+- [CompanyNameByCIKResponse](https://apis.io/schemas/marketstack/marketstack-company-name-by-cikresponse/)
+- [CompanyRatingsResponse](https://apis.io/schemas/marketstack/marketstack-company-ratings-response/)
+- [CurrenciesResponse](https://apis.io/schemas/marketstack/marketstack-currencies-response/)
+- [DividendsResponse](https://apis.io/schemas/marketstack/marketstack-dividends-response/)
+- [EODBar](https://apis.io/schemas/marketstack/marketstack-eodbar/)
+- [EODResponse](https://apis.io/schemas/marketstack/marketstack-eodresponse/)
+- [ETFHoldingsResponse](https://apis.io/schemas/marketstack/marketstack-etfholdings-response/)
+- [ETFListResponse](https://apis.io/schemas/marketstack/marketstack-etflist-response/)
+- [ExchangeMicTickersResponse](https://apis.io/schemas/marketstack/marketstack-exchange-mic-tickers-response/)
+- [ExchangesMicEod](https://apis.io/schemas/marketstack/marketstack-exchanges-mic-eod/)
+- [ExchangesResponse](https://apis.io/schemas/marketstack/marketstack-exchanges-response/)
+- [FrameResponse](https://apis.io/schemas/marketstack/marketstack-frame-response/)
+- [IndexInfoResponse](https://apis.io/schemas/marketstack/marketstack-index-info-response/)
+- [IndexListResponse](https://apis.io/schemas/marketstack/marketstack-index-list-response/)
+- [IntradayResponse](https://apis.io/schemas/marketstack/marketstack-intraday-response/)
+- [SplitsResponse](https://apis.io/schemas/marketstack/marketstack-splits-response/)
+- [StockPriceResponse](https://apis.io/schemas/marketstack/marketstack-stock-price-response/)
+- [SubmissionsByCIKResponse](https://apis.io/schemas/marketstack/marketstack-submissions-by-cikresponse/)
+- …and 6 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Marketstack Context](https://apis.io/jsonld/marketstack/marketstack-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
@@ -112,6 +155,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Marketstack V2 Overlay](https://apis.io/overlays/marketstack/marketstack-v2-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Marketstack API Rules](https://apis.io/rules/marketstack/marketstack-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -119,17 +168,25 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Marketstack Authentication](https://apis.io/security/marketstack/marketstack-authentication/)
 - [Marketstack Domain Security](https://apis.io/security/marketstack/marketstack-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
 - [Marketstack Plans](https://apis.io/plans/marketstack/marketstack-plans/)
+- [Marketstack Plans Pricing](https://apis.io/plans/marketstack/marketstack-plans-pricing/)
+- [Marketstack Price Estimates](https://apis.io/plans/marketstack/marketstack-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Marketstack Rate Limits](https://apis.io/rate-limits/marketstack/marketstack-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Marketstack Finops](https://apis.io/finops/marketstack/marketstack-finops/)
 
 ## Where to find this API
 
@@ -145,22 +202,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://blog.apilayer.com/feed/)
 - [Terms of service](https://marketstack.com/terms)
 - [Privacy policy](https://marketstack.com/privacy)
+- [GitHub](https://github.com/apilayer/)
 - [Status](https://status.marketstack.com)
 
 ## API Evangelist rating
 
-**Kin Score 53.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 44.2 |
-| Contract governance | 4.5 |
-| Operational transparency | 47.4 |
+| Contract quality | 48.1 |
+| Contract governance | 18.2 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 60.1 |
-| Access clarity | 76.3 |
+| Access clarity | 72.3 |
 
-**Agent readiness 30.3** — agent-ready
+**Agent readiness 29.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,8 +243,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 28.7** — Securities & Market Data
+**Regulatory alignment 23.1** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/marketstack/](https://apis.io/providers/marketstack/).
 
